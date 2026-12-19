@@ -3,4 +3,4 @@
 :HL["/fonts/Satoshi-Black.otf","font",{"crossOrigin":"anonymous","type":"font/otf"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"6lw756m3Lj5nB-IXSSrFe","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ua5DKCmxRzvGa6vHKUAqk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
